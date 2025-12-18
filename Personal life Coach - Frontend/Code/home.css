@@ -1,0 +1,449 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    /* background-color: cadetblue; */
+}
+.nav{
+    width: 100%;
+    height: 60px;
+    /* background-color: chocolate  ; */
+    display: flex;
+    margin-top: 10px;
+}
+
+.list ul{
+    display: flex;
+    list-style: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+     margin-left: 70px;
+}
+.list ul li{
+     margin-left: 30px;
+     margin-top: 20px;
+}
+.logo{
+    margin-left: 100px;
+}
+.logo h3{
+    margin-left: 100px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 8px;
+}
+.logo p{
+    margin-left: 110px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.icon{
+    display: flex;
+    margin-top: 20px;
+    font-size: larger;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 50px;
+}
+.icon p{
+    margin-left: 10px;
+}
+
+.sucess{
+    margin-top: 10px;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://static.wixstatic.com/media/11062b_9de2dbff3dda403b944bb98c41cb5764f000.jpg/v1/fill/w_1567,h_787,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/11062b_9de2dbff3dda403b944bb98c41cb5764f000.jpg");
+    text-align: center;
+}
+.img h3{
+    padding-top: 80px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 5px;
+    font-size: 18px;
+}
+
+.img h1{
+    font-size: 100px;
+    margin-top: 5px;
+    font-family:sans-serif;
+    font-weight: 900;
+    letter-spacing: 10px;
+}
+
+.img h2{
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+.img button{
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:large;
+    background-color:black;
+    color:white;
+    border: none;
+    margin-top: 50px;
+}
+
+.about{
+    width: 100%;
+    height: 644px;
+    /* background-color: coral; */
+    display: flex;
+}
+.d1{
+    width: 50%;
+}
+.d2{
+    width: 50%;
+}
+.about h6{
+    margin-left: 260px;
+    margin-top: 80px;
+    font-size: larger;
+    font-weight: bolder;
+
+}
+.about h1{
+    margin-left: 250px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    margin-top: 30px; 
+}
+.info{
+    margin-left: 250px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 60px;
+    font-size: small;
+    text-align: justify;
+    width: 400px;
+}
+.b1
+{
+    margin-left: 250px;
+    margin-top: 60px;
+    padding: 10px;
+    width: 100px;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.b2{
+    padding: 10px;
+    width: 150px;
+    margin-left: 10px;
+    border: 1px solid black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.box{
+    width: 100%;
+    height: 800px;
+    /* background-color: chocolate; */
+    background-image: url("https://wallpapers.com/images/featured/sky-blue-background-klsgg0p0wj4pd0cg.jpg");
+    background-repeat: no-repeat;
+
+}
+.three{
+    display: flex;
+    justify-content:center;
+    gap: 25px;
+    margin-top: 30px;
+}
+.box h6{
+    margin-left: 305px;
+    padding-top: 50px;
+}
+.box h1{
+    margin-left: 300px;
+    margin-top: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+.box1{
+    background-color:transparent;
+    border: 5px solid black;
+    width: 250px;
+    height: 400px;
+    text-align: center;
+}
+.box1 h2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+}
+.box1 p{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+}
+.box1 h5{
+    margin-top: 20px;
+}
+.time{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.box1 button{
+    padding: 10px;
+    width: 150px;
+    margin-left: 10px;
+    border: 1px solid black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+    color: white;
+    margin-top: 100px;
+}
+.box2{
+    background-color:transparent;
+    border: 5px solid black;
+    width: 250px;
+    height: 400px;
+    text-align: center;
+}
+.box2 h2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+}
+.box2 p{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+}
+.box2 h5{
+    margin-top: 20px;
+}
+
+.box2 button{
+    padding: 10px;
+    width: 150px;
+    margin-left: 10px;
+    border: 1px solid black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+    color: white;
+    margin-top: 100px;
+}
+
+.box3{
+    background-color:transparent;
+    border: 5px solid black;
+    width: 250px;
+    height: 400px;
+    text-align: center;
+}
+
+.box3 h2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+}
+.box3 p{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+}
+.box3 h5{
+    margin-top: 20px;
+}
+
+.box3 button{
+    padding: 10px;
+    width: 150px;
+    margin-left: 10px;
+    border: 1px solid black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+    color: white;
+    margin-top: 70px;
+}
+
+.footer{
+    display: flex;
+    background-color: #57bbbf;
+    width: 100%;
+    height: 450px;
+}
+.f1{
+    width: 50%;
+    /* height: 100%; */
+    height: 450px;
+    /* background-color: blueviolet; */
+}
+.f1 h6{
+    margin-top: 20px;
+    font-weight: bolder;
+    font-size: x-large;
+    margin-left: 300px;
+}
+
+.f1 h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 298px;
+    margin-top: 10px;
+}
+
+.fot1{
+    margin-left: 300px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* width: 20px; */
+    margin-right: 170px;
+    /* text-align: justify; */
+    font-size: smaller;
+    margin-top: 30px;
+}
+
+.fot2{
+    margin-left: 300px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-right: 280px;
+    font-size: smaller;
+    margin-top: 30px;
+}
+.email{
+    margin-left: 300px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   font-size: smaller;
+    margin-top: 30px;
+}
+.iccon{
+    margin-left:273px ;
+    margin-top: 30px;
+    font-size: x-large;
+}
+#ficon{
+    margin-left: 20px;
+}
+
+.form{
+    width: 100%;
+    /* background-color: aqua; */
+    margin-top: 50px;
+}
+.fot3{
+    margin-left: 300px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* width: 20px; */
+    margin-right: 170px;
+    /* text-align: justify; */
+    font-size: smaller;
+    margin-top: 30px;
+}
+.f2{
+    width: 50%;
+    height: 450px;
+}
+.f2 span{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    
+    /* margin-left: 10px; */
+}
+
+
+.s1{
+    margin-left: 10px;
+}
+.s2{
+    margin-left: 220px;
+    /* margin-right: 80px ; */
+}
+.f2 input{
+    width: 300px;
+    height: 30px;
+    margin-left: 10px;
+}
+
+#area{
+    height: 80px;
+    margin-right: 380px;
+}
+.form p{
+    margin-top: 10px;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    margin-left: 10px;
+}   
+.form button{
+    padding: 10px;
+    width: 100px;
+    margin-left: 213px;
+    margin-top: 10px;
+    background-color: black;
+    color:white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: 1px solid black;
+}
+
+@media (max-width: 600px) {
+
+    /* NAV */
+    .list ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .list ul li {
+        margin: 10px 0;
+    }
+
+    /* HERO */
+    .img h3 {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    .img h1 {
+        font-size: 42px;
+        letter-spacing: 3px;
+    }
+
+    .img h2 {
+        font-size: 14px;
+    }
+
+    .img button {
+        width: 80%;
+    }
+
+    /* ABOUT */
+    .info {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .b1,
+    .b2 {
+        display: block;
+        margin: 15px auto;
+    }
+
+    /* SERVICES */
+    .box h6,
+    .box h1 {
+        margin-left: auto;
+        text-align: center;
+    }
+
+    .box1,
+    .box2,
+    .box3 {
+        width: 90%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    /* FOOTER FORM */
+    .f2 input,
+    #area {
+        width: 90%;
+    }
+
+    .s2 {
+        margin-left: 10px;
+    }
+
+    .form button {
+        width: 90%;
+        margin-left: 10px;
+    }
+}
